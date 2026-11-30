@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/Abouharga/trailer/releases/download/v1.0.3/AstaliaPlayer-1.0.3.dmg",
-  "notes": "Search results open the title you picked instead of the home screen, and a click on the picture shows or hides the player controls.",
+  "version": "1.0.4",
+  "url": "https://github.com/Abouharga/trailer/releases/download/v1.0.4/AstaliaPlayer-1.0.4.dmg",
+  "notes": "Picture-in-picture keeps a film or a channel playing in a small window above your other apps — the player's MINI PLAYER button, or the new one under the Live TV picture. The home rows and the Live TV categories and channels can be put in your own order, and that order now follows your provider login to your other computers. You can also favourite a search result without opening it, and multi-view is easier to drive with a remote.",
   "minOs": "12"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/Abouharga/trailer/releases/download/v1.0.1/AstaliaPlayer-1.0.1-setup.exe",
-  "notes": "First Windows build. Passwords are kept by Windows itself, and each provider keeps its own cached catalogue.",
+  "version": "1.0.4",
+  "url": "https://github.com/Abouharga/trailer/releases/download/v1.0.4/AstaliaPlayer-1.0.4-setup.exe",
+  "notes": "The first Windows update since 1.0.1, and it carries everything from 1.0.2 and 1.0.3 as well. Picture-in-picture keeps a film or a channel playing in a small window above your other apps. The home rows and the Live TV categories and channels can be put in your own order, and that order follows your provider login to your other computers. Search opens the title you picked, you can favourite a result without opening it, and multi-view is easier to drive with a remote.",
   "minOs": "10"
 }
