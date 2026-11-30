@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/Abouharga/trailer/releases/download/v1.0.3/AstaliaPlayer-1.0.3.apk",
-  "notes": "Search results open the title you picked, large tablets get the layout that fits them, the landscape player controls come back on a tap, and the sign-in password can be shown.",
+  "version": "1.0.4",
+  "url": "https://github.com/Abouharga/trailer/releases/download/v1.0.4/AstaliaPlayer-1.0.4.apk",
+  "notes": "Picture-in-picture keeps a film or a channel playing in a small window while you do something else. Put the home rows and the Live TV categories and channels in your own order. That order now follows your provider login to your other devices. Favourite a search result without opening it. Multi-view is easier to drive with a remote.",
   "minOs": "24"
 }
